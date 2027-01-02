@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2027-01-01T05:53:40.806Z",
+  "updatedAt": "2027-01-02T05:22:24.710Z",
   "leetcode": {
     "totalSolved": 338,
     "easySolved": 76,
     "mediumSolved": 189,
     "hardSolved": 73,
-    "ranking": 446049,
+    "ranking": 446241,
     "contestRating": 1870,
     "contestTopPercentage": 5.81,
     "contestAttended": 12,
     "calendar": {
-      "2026-01-01": 10,
       "2026-01-02": 17,
       "2026-01-04": 2,
       "2026-01-05": 2,
